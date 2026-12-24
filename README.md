@@ -15,13 +15,13 @@
 
 I build features for **iPosterSessions** and help keep it running on Azure. As a Technical Operations Specialist at **aMuze Interactive AB**, I investigate issues users report, test fixes in staging, and manage SQL Server databases.
 
-I started out building websites in Herat, Afghanistan, where I later taught programming. Today I’m studying **DevSecOps at KYH** alongside my work in Stockholm.
+Today I’m studying **DevSecOps at KYH** alongside my work in Stockholm.
 
 `C#` `.NET` `Python` `Django` `JavaScript` `SQL Server` `Azure` `Git`
 
 ## Selected projects
 
-I play classical guitar and read fantasy. Both hobbies have found their way into my code.
+I like classical guitar and read fantasy. Both hobbies have found their way into my code.
 
 <table>
   <tr>
