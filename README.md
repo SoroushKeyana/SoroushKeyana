@@ -1,17 +1,43 @@
-# Soroush Keyana
+<p align="center">
+  <a href="https://soroushkeyana.github.io/">
+    <picture>
+      <source media="(max-width: 600px)" srcset="./stockholm-mobile.png">
+      <img src="./stockholm.png" width="100%" alt="Soroush Keyana · Full-stack developer in Stockholm, Sweden">
+    </picture>
+  </a>
+</p>
 
-**Full-stack developer** · Stockholm, Sweden · [Portfolio](https://soroushkeyana.github.io/) · [LinkedIn](https://www.linkedin.com/in/soroush-keyana-666243150/)
+<p align="center">
+  <a href="https://soroushkeyana.github.io/"><strong>Portfolio</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/soroush-keyana-666243150/"><strong>LinkedIn</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://soroushkeyana.github.io/files/resume.pdf"><strong>CV</strong></a>
+</p>
 
 I build features for **iPosterSessions** and help keep it running on Azure. As a Technical Operations Specialist at **aMuze Interactive AB**, I investigate issues users report, test fixes in staging, and manage SQL Server databases.
 
-I started out building websites for clients in Herat, Afghanistan, where I later taught programming to computer science students. These days, I’m studying **DevSecOps at KYH** alongside my work in Stockholm.
+I started out building websites in Herat, Afghanistan, where I later taught programming. Today I’m studying **DevSecOps at KYH** alongside my work in Stockholm.
+
+`C#` `.NET` `Python` `Django` `JavaScript` `SQL Server` `Azure` `Git`
 
 ## Selected projects
 
-- **[FailSafe WeatherMonitor](https://github.com/SoroushKeyana/FailSafe-WeatherMonitor)** combines historical weather records with live readings from Gothenburg. I used C# and EF Core for imports and a unique index in SQL Server to prevent duplicate readings.
-- **[Hogwarts Duels](https://github.com/SoroushKeyana/Hogwarts-Duels)** gives players ten seconds to counter each spell. I used Python and Django to track turns and calculate damage, and JavaScript for the countdown.
-- **[Group Chat](https://github.com/SoroushKeyana/Group-Chat)** is a React app for real-time conversations. It uses Node.js and Socket.IO to deliver messages and alerts the sender if a message fails.
+I play classical guitar and read fantasy. Both hobbies have found their way into my code.
 
----
-
-Outside work, I play classical guitar and read fantasy. That might explain why I built [a guitar auction site](https://github.com/SoroushKeyana/Guitar-Auctions) and [a social network for Harry Potter fans](https://github.com/SoroushKeyana/DiagonAlley).
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SoroushKeyana/Hogwarts-Duels"><img src="./duels.png" width="100%" alt="Two spells meet in front of a moonlit castle"></a>
+      <h3>Hogwarts Duels</h3>
+      <p>Players have ten seconds to counter a spell. Django tracks turns, damage, and house points.</p>
+      <p><a href="https://github.com/SoroushKeyana/Hogwarts-Duels"><strong>Code</strong></a> · <a href="https://youtu.be/Mff-cJheVd4">Demo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SoroushKeyana/Guitar-Auctions"><img src="./guitar.png" width="100%" alt="A six-string acoustic guitar"></a>
+      <h3>Guitar Auctions</h3>
+      <p>List a guitar, place a bid, or save an auction to your watchlist. The highest bidder wins.</p>
+      <p><a href="https://github.com/SoroushKeyana/Guitar-Auctions"><strong>Code</strong></a> · <a href="https://youtu.be/EbDrXVappvU">Demo</a></p>
+    </td>
+  </tr>
+</table>
